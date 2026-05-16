@@ -1,0 +1,43 @@
+# Web framework
+Django>=4.2,<5.0
+
+# Google Gemini AI (free - for resume parsing)
+google-genai>=1.0.0
+
+# Google APIs (Sheets integration)
+google-api-python-client>=2.100.0
+google-auth-httplib2>=0.2.0
+google-auth-oauthlib>=1.1.0
+
+# Resume file parsing
+pypdf>=4.0.0
+pdfminer.six>=20221105
+python-docx>=1.1.0
+docx2txt>=0.8
+
+# Utilities
+Pillow>=10.0.0
+
+
+# Web framework
+Django>=4.2,<5.0
+
+# Google Gemini AI (free — for resume parsing)
+google-genai>=1.0.0
+
+# Google APIs (Sheets integration)
+google-api-python-client>=2.100.0
+google-auth-httplib2>=0.2.0
+google-auth-oauthlib>=1.1.0
+
+# Resume file parsing — text-layer
+pypdf>=4.0.0
+pdfminer.six>=20221105
+python-docx>=1.1.0
+docx2txt>=0.8
+
+# OCR dependencies — for scanned/image-based PDFs
+# Also requires system packages: sudo apt install tesseract-ocr poppler-utils
+pdf2image>=1.17.0
+pytesseract>=0.3.10
+Pillow>=10.0.0
